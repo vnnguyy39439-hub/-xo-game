@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#090414">
+<meta name="description" content="NEON RIFT — لعبة قتال فضائي ثلاثية الأبعاد بإيقاع Synthwave.">
+<title>NEON RIFT — قتال فضائي</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game-shell">
+  <canvas id="game-canvas" aria-label="مشهد لعبة NEON RIFT ثلاثي الأبعاد"></canvas>
+  <div class="scanlines"></div>
+  <header class="hud">
+    <div class="hud-left">
+      <div class="metric"><span>النقاط</span><strong id="score">000000</strong></div>
+      <div class="metric"><span>أفضل نتيجة</span><strong id="best">000000</strong></div>
+    </div>
+    <div class="hull">
+      <div class="hull-label"><span>سلامة السفينة</span><strong id="hull-value">100%</strong></div>
+      <div class="bar"><i id="hull-bar"></i></div>
+    </div>
+    <button id="pause-btn" class="icon-btn" aria-label="إيقاف مؤقت">Ⅱ</button>
+  </header>
+  <div class="wave-tag"><span id="wave">الموجة 01</span><b id="combo">COMBO ×1</b></div>
+  <div class="reticle" aria-hidden="true"></div>
+  <div class="bottom-hud">
+    <div class="speed"><span>VELOCITY</span><strong id="speed">240</strong><small>KM/H</small></div>
+    <div class="weapon"><span>المدفع النبضي</span><strong>PLASMA / AUTO</strong></div>
+    <button id="bomb-btn" class="bomb-btn"><span>قنبلة طاقة</span><b id="bomb-count">03</b></button>
+  </div>
+  <div class="touch-controls">
+    <button id="left-btn" class="move-btn" aria-label="تحرك لليسار">‹</button>
+    <div class="drag-hint">اسحب للتحرك</div>
+    <button id="right-btn" class="move-btn" aria-label="تحرك لليمين">›</button>
+  </div>
+  <section id="start-screen" class="screen">
+    <div class="title-mark">N<span>R</span></div>
+    <p class="kicker">ARCADE SPACE COMBAT // 2089</p>
+    <h1>NEON <em>RIFT</em></h1>
+    <p class="intro">شقّ طريقك عبر القطاع المظلم.<br>أسقط الأسطول المعادي وابقَ في المدار.</p>
+    <div class="start-stats"><span>3D WEBGL</span><span>ENDLESS WAVES</span><span>TOUCH READY</span></div>
+    <button id="start-btn" class="main-btn">ابدأ المهمة <span>←</span></button>
+    <p class="controls-note">الموبايل: اسحب يميناً ويساراً للتحرك • زر القنبلة للهجوم الشامل</p>
+  </section>
+  <section id="pause-screen" class="screen hidden">
+    <p class="kicker">MISSION PAUSED</p><h2>توقف مؤقت</h2>
+    <button id="resume-btn" class="main-btn">متابعة اللعب</button>
+    <button id="pause-restart" class="text-btn">إعادة المهمة</button>
+  </section>
+  <section id="over-screen" class="screen hidden">
+    <p class="kicker">SIGNAL LOST</p><h2>انتهت المهمة</h2>
+    <div class="final-score"><span>نتيجتك</span><strong id="final-score">000000</strong></div>
+    <button id="again-btn" class="main-btn">حاول مرة أخرى</button>
+  </section>
+  <div id="toast" class="toast"></div>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
