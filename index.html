@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101426">
+<title>لعبة XO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="game">
+<header><p class="eyebrow">لعبة كلاسيكية</p><h1>إكس أو <span>XO</span></h1><p class="subtitle">تحدَّ صديقك في جولة سريعة</p></header>
+<section class="scoreboard" aria-label="النتيجة">
+<div class="score active" id="xScore"><span>اللاعب X</span><strong id="scoreX">0</strong></div>
+<div class="score" id="drawScore"><span>تعادل</span><strong id="scoreDraw">0</strong></div>
+<div class="score" id="oScore"><span>اللاعب O</span><strong id="scoreO">0</strong></div>
+</section>
+<p class="status" id="status" aria-live="polite">دور اللاعب X</p>
+<section class="board" aria-label="لوحة لعبة إكس أو">
+<button class="cell" type="button" data-index="0" aria-label="المربع 1"></button>
+<button class="cell" type="button" data-index="1" aria-label="المربع 2"></button>
+<button class="cell" type="button" data-index="2" aria-label="المربع 3"></button>
+<button class="cell" type="button" data-index="3" aria-label="المربع 4"></button>
+<button class="cell" type="button" data-index="4" aria-label="المربع 5"></button>
+<button class="cell" type="button" data-index="5" aria-label="المربع 6"></button>
+<button class="cell" type="button" data-index="6" aria-label="المربع 7"></button>
+<button class="cell" type="button" data-index="7" aria-label="المربع 8"></button>
+<button class="cell" type="button" data-index="8" aria-label="المربع 9"></button>
+</section>
+<div class="actions"><button class="primary" id="restart" type="button">جولة جديدة</button><button class="secondary" id="reset" type="button">تصفير النتائج</button></div>
+<footer>صُممت للعب على الهاتف والكمبيوتر</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
